@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Services — CBW</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Corporate consulting and technology services to help businesses grow faster and smarter." />
+  <meta name="theme-color" content="#0b4ea2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+  <meta property="og:title" content="CBW — Corporate Business Website">
+  <meta property="og:description" content="Consulting, strategy and full-stack development for modern enterprises.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:url" content="https://example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="CBW logo" width="36" height="36"> CBW
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Services</h1>
+    <p>From strategy to delivery, we partner with you end-to-end.</p>
+
+    <div class="grid-3">
+      <article class="card service-card">
+        <img src="assets/images/service1.jpg" alt="Consulting service" width="800" height="533" loading="lazy">
+        <h3>Product Consulting</h3>
+        <p>Discovery, user research, roadmapping, and KPIs to align teams and reduce risk.</p>
+      </article>
+
+      <article class="card service-card">
+        <img src="assets/images/service2.jpg" alt="Strategy service" width="800" height="533" loading="lazy">
+        <h3>Growth & Strategy</h3>
+        <p>Pricing, funnels, and experimentation frameworks to scale sustainably.</p>
+      </article>
+
+      <article class="card service-card">
+        <img src="assets/images/service3.jpg" alt="Development service" width="800" height="533" loading="lazy">
+        <h3>Design & Engineering</h3>
+        <p>Design systems and full-stack development with quality gates and CI/CD pipelines.</p>
+      </article>
+    </div>
+
+    <h2>Engagement Models</h2>
+    <div class="pricing grid-3">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p>Best for MVPs and pilots.</p>
+        <ul>
+          <li>2-person squad</li>
+          <li>Rapid discovery</li>
+          <li>4-week engagement</li>
+        </ul>
+      </div>
+
+      <div class="price-card price-card--featured">
+        <h3>Growth</h3>
+        <p>Ideal for scaling products.</p>
+        <ul>
+          <li>3–4 person squad</li>
+          <li>Design + build + QA</li>
+          <li>8–12 weeks</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <p>Complex programs & compliance.</p>
+        <ul>
+          <li>Dedicated cross-functional team</li>
+          <li>Security reviews</li>
+          <li>Quarterly roadmap</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h3>CBW</h3>
+        <p>Corporate Business Website — consulting & technology studio.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="subfooter">© 2025 CBW. All rights reserved.</div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://example.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://example.com/services.html"
+      }
+    ]
+  }
+  </script>
+</body>
+</html>

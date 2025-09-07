@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>CBW — Corporate Business Website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Corporate consulting and technology services to help businesses grow faster and smarter." />
+  <meta name="theme-color" content="#0b4ea2" />
+
+  <!-- Fonts & Favicon -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Styles & Scripts -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CBW — Corporate Business Website">
+  <meta property="og:description" content="Consulting, strategy and full-stack development for modern enterprises.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:url" content="https://example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CBW — Corporate Business Website",
+    "url": "https://example.com/",
+    "logo": "https://example.com/assets/images/logo.png",
+    "sameAs": [
+      "https://www.linkedin.com/",
+      "https://twitter.com/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="CBW logo" width="36" height="36"> CBW
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>We help enterprises ship faster with confidence.</h1>
+        <p>CBW partners with modern businesses to deliver strategy, design, and engineering that moves the needle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="services.html">Explore Services</a>
+          <a class="btn btn-ghost" href="portfolio.html">See Work</a>
+        </div>
+      </div>
+      <img class="hero-img" src="assets/images/hero.jpg" alt="Team collaborating around laptops in a modern office" width="960" height="540" loading="eager">
+    </section>
+
+    <section class="features container">
+      <h2 class="section-title">Why teams choose CBW</h2>
+      <div class="grid-3">
+        <article class="card"><h3>Senior Expertise</h3><p>Our consultants average 8+ years across finance, healthcare, and SaaS — we embed and deliver.</p></article>
+        <article class="card"><h3>Delivery at Speed</h3><p>Lean squads, modern tooling, and automation help you ship value in weeks, not quarters.</p></article>
+        <article class="card"><h3>Measurable Outcomes</h3><p>We align to OKRs and define clear success metrics from day one to avoid scope creep.</p></article>
+      </div>
+    </section>
+
+    <section class="stats container">
+      <ul class="stats-grid">
+        <li><span class="stat">120+</span><span>projects delivered</span></li>
+        <li><span class="stat">35%</span><span>avg. conversion lift</span></li>
+        <li><span class="stat">98%</span><span>on-time delivery</span></li>
+        <li><span class="stat">24/7</span><span>support coverage</span></li>
+      </ul>
+    </section>
+
+    <section class="testimonials container">
+      <h2 class="section-title">Client feedback</h2>
+      <div class="grid-3">
+        <blockquote class="quote">“CBW accelerated our roadmap by six months and unlocked a new revenue stream.”<cite>— Priya Menon, VP Product, FinEdge</cite></blockquote>
+        <blockquote class="quote">“Clean execution, strong communication, and a genuine partner mindset.”<cite>— Arjun Patel, CTO, MedFlow</cite></blockquote>
+        <blockquote class="quote">“From discovery to launch, the team delivered above expectations.”<cite>— Rhea Kapoor, COO, Cartly</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <div class="cta-card">
+        <h2>Ready to move faster?</h2>
+        <p>Book a free consultation — we’ll review your goals and propose a pragmatic roadmap.</p>
+        <a class="btn btn-primary" href="contact.html">Contact us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h3>CBW</h3>
+        <p>Corporate Business Website — consulting & technology studio.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="subfooter">© 2025 CBW. All rights reserved.</div>
+  </footer>
+
+  <!-- Breadcrumb JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://example.com/"
+      }
+    ]
+  }
+  </script>
+</body>
+</html>
